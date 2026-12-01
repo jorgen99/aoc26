@@ -1,0 +1,21 @@
+(ns jorgen.aoc__YEAR__.dec__DAY__
+  (:require
+    [clojure.string :as str]
+    [jorgen.util :as util]))
+
+
+(let [lines (util/file->lines "dec__DAY___sample.txt")]
+  lines)
+
+
+(defn part1 [lines]
+  1)
+
+
+(comment
+  (time (part1 (util/file->lines "dec__DAY___sample.txt"))))
+;(time (part1 (util/file->lines "dec__DAY___input.txt")))
+;(time (part2 (util/file->lines "dec__DAY___sample.txt")))
+;(time (part2 (util/file->lines "dec__DAY___input.txt"))))
+
+
