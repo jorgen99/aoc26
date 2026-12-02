@@ -1,6 +1,5 @@
 (ns jorgen.aoc26.dec01
   (:require
-    [clojure.string :as str]
     [jorgen.util :as util]))
 
 

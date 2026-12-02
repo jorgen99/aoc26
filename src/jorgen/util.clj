@@ -14,6 +14,14 @@
        str/split-lines))
 
 
+(defn line->array [filename]
+  (->> filename
+       (str "resources/")
+       slurp
+       str/trim-newline
+       (map str)))
+
+
 (defn char->int [^Character c]
   (Character/digit c 10))
 
@@ -36,11 +44,12 @@
 (defn find-first-index
   "Index of the first element where the predicate is true"
   [f col]
-  (reduce-kv
-    (fn [_ idx x]
-      (when (f x) (reduced idx)))
-    nil
-    col))
+  (first
+    (keep-indexed
+      (fn [idx x]
+        (when (f x) idx))
+      col)))
+
 
 
 (defn digit? [c]
