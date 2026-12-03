@@ -135,10 +135,10 @@
   "Given a direction and a position get the new position.
    Ignoring 'going out of the grid' resulting in -1
   Ex.
-       :n  [1 2] => [1 1]
-       :e  [3 8] => [4 8]
-       :sw [3 8] => [2 9]
-       :n  [1 0] => [1 -1]
+        [1 2] :n  => [1 1]
+        [3 8] :e  => [4 8]
+        [3 8] :sw => [2 9]
+        [1 0] :n  => [1 -1]
   "
   [[x y] direction]
   (case direction
